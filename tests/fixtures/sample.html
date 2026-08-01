@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Token-Fixture</title>
+    <style>
+      html { background: #ffffff; color: #111111; }
+      body { margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5; }
+      header { background: #2563eb; color: #ffffff; padding: 32px; }
+      h1 { font-size: 48px; font-weight: 700; margin: 0; }
+      main { padding: 32px; display: grid; gap: 16px; }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e5e5e5;
+        border-radius: 8px;
+        padding: 16px;
+        box-shadow: rgba(0, 0, 0, 0.08) 0px 1px 2px 0px;
+      }
+      .card p { margin: 0 0 8px; font-size: 16px; }
+      .note { font-family: Georgia, serif; font-size: 14px; color: #555555; }
+    </style>
+  </head>
+  <body>
+    <header><h1>Fixture for token extraction</h1></header>
+    <main>
+      <div class="card">
+        <p>First paragraph with enough text for the text color to gain weight and not get lost.</p>
+        <p>Second paragraph, also in the default size, so that 16px stays the dominant text size.</p>
+      </div>
+      <div class="card">
+        <p>Third paragraph in a second card, so that radius, border and shadow occur more than once.</p>
+        <p class="note">Small note in a second font family.</p>
+      </div>
+    </main>
+  </body>
+</html>

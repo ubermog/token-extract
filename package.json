@@ -1,0 +1,31 @@
+{
+  "name": "token-extract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Extract design tokens (OKLCH colours, typography, spacing, radii, shadows) from a public website with Playwright.",
+  "bin": {
+    "token-extract": "src/cli.ts"
+  },
+  "scripts": {
+    "extract": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT",
+  "author": "Dominik Reydt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ubermog/token-extract"
+  }
+}
